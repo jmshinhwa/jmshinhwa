@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200" role="img" aria-label="ReadyStack">
+  <title>ReadyStack</title>
+  <rect width="1200" height="1200" fill="#191410"/>
+
+  <!-- stacked bars: the "stack" -->
+  <rect x="410" y="262" width="378" height="56" rx="10" fill="#E3B664"/>
+  <rect x="447" y="345" width="304" height="52" rx="10" fill="#C69A4E"/>
+  <rect x="481" y="423" width="234" height="48" rx="10" fill="#8C8279"/>
+
+  <!-- Rs monogram — R and s set as one tight lockup -->
+  <text x="576" y="790" font-family="Georgia, 'Times New Roman', serif"
+        font-size="300" font-weight="700" text-anchor="middle" fill="#FFFFFF">R</text>
+  <text x="686" y="790" font-family="Georgia, 'Times New Roman', serif"
+        font-size="205" font-weight="700" text-anchor="middle" fill="#D9A94F">s</text>
+
+  <!-- wordmark -->
+  <text x="600" y="935" font-family="Helvetica, Arial, sans-serif"
+        font-size="86" font-weight="600" letter-spacing="15"
+        text-anchor="middle" fill="#DDD5CB">READYSTACK</text>
+</svg>
