@@ -19,6 +19,21 @@ One repository, one folder per tool, each one opens in the browser and finishes 
 | Organic dropshipping test: real profit per order and per video | [en](https://jmshinhwa.github.io/rulestamp-tools/organic-dropshipping-tracker/) · [de](https://jmshinhwa.github.io/rulestamp-tools/dropshipping-content-tracker/) · [es](https://jmshinhwa.github.io/rulestamp-tools/dropshipping-organico-pruebas-videos-margen/) |
 | Freelancer income and expenses: who owes you, next months' cash | [pt](https://jmshinhwa.github.io/rulestamp-tools/planilha-de-receitas-e-despesas/) |
 
+### Dates coming up for developers (checked 2 Dec 2026)
+
+| Date | What ends or starts | Check |
+|---|---|---|
+| 28 Dec 2026 | Kubernetes 1.35 enters maintenance mode (end of support 28 Feb 2027) | `kubectl version` |
+| 31 Dec 2026 | PHP 8.2 security support ends | `php -v` · `"php"` in composer.json |
+| 30 Apr 2027 | Node.js 22 end of life | `node -v` · `engines` · `FROM node:22` |
+| 1 Jun 2027 | Ubuntu 22.04 LTS standard support ends | `lsb_release -a` |
+| 31 Oct 2027 | Python 3.11 end of life | `python3 --version` · `requires-python` |
+| 11 Nov 2027 | PostgreSQL 15 end of life | `SELECT version();` |
+| 11 Dec 2027 | EU Cyber Resilience Act applies in full (reporting duties since 11 Sep 2026) | SBOM · support period · vulnerability contact |
+
+Already past: Node 20 removed from GitHub Actions runners (Sep 2026) · Python 3.10 (1 Oct 2026) · PostgreSQL 14 (12 Nov 2026) · MySQL 8.0 (30 Apr 2026).
+Sources: [endoflife.date](https://endoflife.date) (links to each project's own policy) · [GitHub changelog](https://github.blog/changelog/) · [EU Commission, CRA reporting](https://digital-strategy.ec.europa.eu/en/policies/cra-reporting).
+
 ### Things you download and run
 
 | Repository | What it is |
